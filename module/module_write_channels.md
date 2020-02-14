@@ -3,7 +3,6 @@
 ```csharp
 Relay relay = ...
 
-int channel = 1;
 bool state = true;
 relay.WriteChannels(state);
 ```
