@@ -13,4 +13,6 @@
   * [[Writing channel|module_write_channel]]
   * [[Reading all channels|module_read_channels]]
   * [[Writing all channels|module_write_channels]]
+* Demos
+  * [[Application|demo_app]]
   
